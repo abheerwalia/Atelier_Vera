@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#ECE8DF"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B3D5B"/>
+      <stop offset="60%" stop-color="#213048"/>
+      <stop offset="100%" stop-color="#192438"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#182030" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Sleeves -->
+    <path d="M168 182 L84 445 L136 460 L196 262 Z" fill="#202F47" stroke="#152033" stroke-width="1.5"/>
+    <path d="M432 182 L516 445 L464 460 L404 262 Z" fill="#202F47" stroke="#152033" stroke-width="1.5"/>
+    <!-- Body -->
+    <path d="M178 172 L248 148 Q300 172 352 148 L422 172 L416 575 L184 575 Z" fill="url(#indigo)" stroke="#152033" stroke-width="1.5"/>
+    <!-- Collar -->
+    <path d="M248 148 L272 204 L300 180 L266 144 Z" fill="#1D2B42" stroke="#121C2B" stroke-width="1.2"/>
+    <path d="M352 148 L328 204 L300 180 L334 144 Z" fill="#1D2B42" stroke="#121C2B" stroke-width="1.2"/>
+    <!-- Copper selvedge contrast stitch -->
+    <line x1="292" y1="180" x2="292" y2="575" stroke="#B67647" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <line x1="308" y1="180" x2="308" y2="575" stroke="#B67647" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <line x1="184" y1="548" x2="416" y2="548" stroke="#B67647" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <!-- Chest pockets -->
+    <rect x="205" y="255" width="72" height="82" fill="#243550" stroke="#B67647" stroke-width="1.1"/>
+    <path d="M205 255 L241 278 L277 255 Z" fill="#1D2B42" stroke="#B67647" stroke-width="1.1"/>
+    <rect x="323" y="255" width="72" height="82" fill="#243550" stroke="#B67647" stroke-width="1.1"/>
+    <path d="M323 255 L359 278 L395 255 Z" fill="#1D2B42" stroke="#B67647" stroke-width="1.1"/>
+    <!-- Copper Rivets & Buttons -->
+    <circle cx="300" cy="212" r="5" fill="#C98A55" stroke="#8C5932" stroke-width="1"/>
+    <circle cx="300" cy="282" r="5" fill="#C98A55" stroke="#8C5932" stroke-width="1"/>
+    <circle cx="300" cy="352" r="5" fill="#C98A55" stroke="#8C5932" stroke-width="1"/>
+    <circle cx="300" cy="422" r="5" fill="#C98A55" stroke="#8C5932" stroke-width="1"/>
+    <circle cx="300" cy="492" r="5" fill="#C98A55" stroke="#8C5932" stroke-width="1"/>
+  </g>
+  <text x="300" y="730" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#6B665D">SELVEDGE &amp; CO. · 13.5OZ DENIM</text>
+</svg>

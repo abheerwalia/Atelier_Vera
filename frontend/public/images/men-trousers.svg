@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#ECE8DF"/>
+    </linearGradient>
+    <linearGradient id="chino" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C4B69F"/>
+      <stop offset="60%" stop-color="#B3A48C"/>
+      <stop offset="100%" stop-color="#A1927A"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#2A2620" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <path d="M210 148 L390 148 L394 180 L206 180 Z" fill="#A99A82" stroke="#8C7E67" stroke-width="1.5"/>
+    <path d="M206 180 L300 180 L294 350 L276 648 L206 648 L194 420 Z" fill="url(#chino)" stroke="#8C7E67" stroke-width="1.5"/>
+    <path d="M300 180 L394 180 L406 420 L394 648 L324 648 L306 350 Z" fill="url(#chino)" stroke="#8C7E67" stroke-width="1.5"/>
+    <circle cx="300" cy="164" r="4.5" fill="#4A3F32"/>
+    <line x1="300" y1="180" x2="300" y2="305" stroke="#8C7E67" stroke-width="1.2"/>
+    <path d="M212 200 L232 258" stroke="#8C7E67" stroke-width="1.3"/>
+    <path d="M388 200 L368 258" stroke="#8C7E67" stroke-width="1.3"/>
+  </g>
+  <text x="300" y="730" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#6B665D">SELVEDGE &amp; CO. · COTTON TWILL</text>
+</svg>

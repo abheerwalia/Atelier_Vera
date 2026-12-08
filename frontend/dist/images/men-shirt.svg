@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#ECE8DF"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7B866E"/>
+      <stop offset="55%" stop-color="#6B755F"/>
+      <stop offset="100%" stop-color="#5B6450"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#2A2620" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Sleeves -->
+    <path d="M165 185 L88 330 L132 355 L195 255 Z" fill="#68725C" stroke="#535B48" stroke-width="1.5"/>
+    <path d="M435 185 L512 330 L468 355 L405 255 Z" fill="#68725C" stroke="#535B48" stroke-width="1.5"/>
+    <!-- Body -->
+    <path d="M180 170 L248 148 Q300 175 352 148 L420 170 L418 590 Q300 604 182 590 Z" fill="url(#sage)" stroke="#535B48" stroke-width="1.5"/>
+    <!-- Collar -->
+    <path d="M248 148 L272 206 L300 182 L266 144 Z" fill="#5D6752" stroke="#4D5543" stroke-width="1.2"/>
+    <path d="M352 148 L328 206 L300 182 L334 144 Z" fill="#5D6752" stroke="#4D5543" stroke-width="1.2"/>
+    <!-- Placket & Stitch -->
+    <line x1="300" y1="182" x2="300" y2="594" stroke="#505846" stroke-width="1.5"/>
+    <line x1="292" y1="182" x2="292" y2="594" stroke="#8C977E" stroke-width="0.8" stroke-dasharray="4 3"/>
+    <!-- Utility Pockets -->
+    <rect x="206" y="275" width="70" height="82" rx="3" fill="#6E7862" stroke="#525A48" stroke-width="1.2"/>
+    <path d="M206 275 L241 296 L276 275 Z" fill="#626B56" stroke="#525A48" stroke-width="1"/>
+    <rect x="324" y="275" width="70" height="82" rx="3" fill="#6E7862" stroke="#525A48" stroke-width="1.2"/>
+    <path d="M324 275 L359 296 L394 275 Z" fill="#626B56" stroke="#525A48" stroke-width="1"/>
+    <!-- Corozo Buttons -->
+    <circle cx="300" cy="215" r="4.5" fill="#D5CCB8" stroke="#8A806D" stroke-width="1"/>
+    <circle cx="300" cy="285" r="4.5" fill="#D5CCB8" stroke="#8A806D" stroke-width="1"/>
+    <circle cx="300" cy="355" r="4.5" fill="#D5CCB8" stroke="#8A806D" stroke-width="1"/>
+    <circle cx="300" cy="425" r="4.5" fill="#D5CCB8" stroke="#8A806D" stroke-width="1"/>
+    <circle cx="300" cy="495" r="4.5" fill="#D5CCB8" stroke="#8A806D" stroke-width="1"/>
+  </g>
+  <text x="300" y="730" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#6B665D">KORA STUDIO · LINEN OVERSHIRT</text>
+</svg>

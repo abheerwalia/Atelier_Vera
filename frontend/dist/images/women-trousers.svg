@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#ECE8DF"/>
+    </linearGradient>
+    <linearGradient id="wool" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3C3D3A"/>
+      <stop offset="60%" stop-color="#2F302E"/>
+      <stop offset="100%" stop-color="#242523"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#1E1E1C" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Waistband -->
+    <path d="M210 140 L390 140 L396 175 L204 175 Z" fill="#2A2B29" stroke="#1B1C1A" stroke-width="1.5"/>
+    <!-- Left & Right Wide Legs -->
+    <path d="M204 175 L300 175 L294 345 L278 655 L176 655 Z" fill="url(#wool)" stroke="#1B1C1A" stroke-width="1.5"/>
+    <path d="M300 175 L396 175 L424 655 L322 655 L306 345 Z" fill="url(#wool)" stroke="#1B1C1A" stroke-width="1.5"/>
+    <!-- Pressed Center Creases & Double Pleats -->
+    <line x1="250" y1="175" x2="228" y2="655" stroke="#4D4E4A" stroke-width="1.5"/>
+    <line x1="350" y1="175" x2="372" y2="655" stroke="#4D4E4A" stroke-width="1.5"/>
+    <line x1="230" y1="175" x2="226" y2="235" stroke="#1E1F1D" stroke-width="1.5"/>
+    <line x1="370" y1="175" x2="374" y2="235" stroke="#1E1F1D" stroke-width="1.5"/>
+    <!-- Belt loops -->
+    <rect x="232" y="138" width="8" height="39" fill="#333431"/>
+    <rect x="360" y="138" width="8" height="39" fill="#333431"/>
+  </g>
+  <text x="300" y="730" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#6B665D">KORA STUDIO · WIDE-LEG VIRGIN WOOL</text>
+</svg>

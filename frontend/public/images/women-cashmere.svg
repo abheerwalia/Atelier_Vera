@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#ECE8DF"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="60%" stop-color="#EFEAE0"/>
+      <stop offset="100%" stop-color="#E4DDD0"/>
+    </linearGradient>
+    <pattern id="rib" width="8" height="20" patternUnits="userSpaceOnUse">
+      <line x1="2" y1="0" x2="2" y2="20" stroke="#DDD5C6" stroke-width="1.2"/>
+      <line x1="6" y1="0" x2="6" y2="20" stroke="#FAF8F4" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#2A2620" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Sleeves -->
+    <path d="M170 190 L92 435 L142 452 L198 265 Z" fill="url(#ivory)" stroke="#CFC7B6" stroke-width="1.5"/>
+    <path d="M430 190 L508 435 L458 452 L402 265 Z" fill="url(#ivory)" stroke="#CFC7B6" stroke-width="1.5"/>
+    <!-- Body -->
+    <path d="M180 175 L252 155 L300 265 L348 155 L420 175 L414 570 Q300 582 186 570 Z" fill="url(#ivory)" stroke="#CFC7B6" stroke-width="1.5"/>
+    <path d="M180 175 L252 155 L300 265 L348 155 L420 175 L414 570 Q300 582 186 570 Z" fill="url(#rib)" opacity="0.55"/>
+    <!-- Ribbed Hem -->
+    <rect x="186" y="535" width="228" height="35" fill="#E6DFD2" stroke="#CFC7B6" stroke-width="1"/>
+    <!-- V-neck Placket -->
+    <path d="M252 155 L300 265 L300 570" fill="none" stroke="#CFC7B6" stroke-width="2"/>
+    <path d="M348 155 L300 265" fill="none" stroke="#CFC7B6" stroke-width="2"/>
+    <!-- Mother of pearl buttons -->
+    <circle cx="300" cy="295" r="5" fill="#FDFCF9" stroke="#C5BCA9" stroke-width="1.2"/>
+    <circle cx="300" cy="365" r="5" fill="#FDFCF9" stroke="#C5BCA9" stroke-width="1.2"/>
+    <circle cx="300" cy="435" r="5" fill="#FDFCF9" stroke="#C5BCA9" stroke-width="1.2"/>
+    <circle cx="300" cy="505" r="5" fill="#FDFCF9" stroke="#C5BCA9" stroke-width="1.2"/>
+  </g>
+  <text x="300" y="730" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#6B665D">NORDIC LOOM · GRADE-A CASHMERE</text>
+</svg>
